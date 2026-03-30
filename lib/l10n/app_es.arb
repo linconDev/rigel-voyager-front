@@ -1,0 +1,111 @@
+{
+  "@@locale": "es",
+  "login": "Iniciar sesión",
+  "@login": {
+    "description": "Inicia sesión en tu cuenta para acceder a funciones y configuraciones personalizadas."
+  },
+  "username": "Nombre de usuario",
+  "@username": {
+    "description": "Ingresa tu nombre de usuario para iniciar sesión."
+  },
+  "password": "Contraseña",
+  "@password": {
+    "description": "Ingresa tu contraseña para iniciar sesión."
+  },
+  "createAccount": "Crear cuenta",
+  "@createAccount": {
+    "description": "Crea una nueva cuenta para comenzar a usar la aplicación."
+  },
+  "register": "Registrar",
+  "@register": {
+    "description": "Registra una nueva cuenta con tus datos."
+  },
+  "loginFailed": "Error de inicio de sesión",
+  "@loginFailed": {
+    "description": "El intento de inicio de sesión no fue exitoso. Por favor, verifica tus credenciales."
+  },
+  "registrationSuccessful": "Registro exitoso",
+  "@registrationSuccessful": {
+    "description": "Tu cuenta ha sido creada exitosamente. Ahora puedes iniciar sesión."
+  },
+  "registrationFailed": "Error de registro",
+  "@registrationFailed": {
+    "description": "Hubo un error durante el registro. Por favor, inténtalo de nuevo."
+  },
+  "imageOfTheDay": "Imagen del Día",
+  "@imageOfTheDay": {
+    "description": "Ver la imagen destacada del día de la agencia espacial."
+  },
+  "failedLoadData": "Error al cargar datos",
+  "@failedLoadData": {
+    "description": "Ocurrió un error al intentar cargar los datos. Por favor, verifica tu conexión a internet."
+  },
+  "errorLoadingImage": "Error al cargar imagen",
+  "@errorLoadingImage": {
+    "description": "Hubo un error al intentar cargar la imagen. Por favor, inténtalo de nuevo más tarde."
+  },
+  "errorOccurred": "Ocurrió un error",
+  "@errorOccurred": {
+    "description": "Ha ocurrido un error inesperado. Por favor, inténtalo de nuevo más tarde."
+  },
+  "noImageForDate": "Sin imagen para la fecha seleccionada",
+  "@noImageForDate": {
+    "description": "No hay imagen disponible para la fecha seleccionada. Por favor, elige otra fecha."
+  },
+  "home": "Inicio",
+  "@home": {
+    "description": "Navega a la pantalla de inicio de la aplicación."
+  },
+  "settings": "Configuraciones",
+  "@settings": {
+    "description": "Accede a las configuraciones de la aplicación."
+  },
+  "logout": "Cerrar sesión",
+  "@logout": {
+    "description": "Cerrar sesión de tu cuenta."
+  },
+  "saveSettings": "Guardar configuraciones",
+  "@saveSettings": {
+    "description": "Guarda los cambios realizados en las configuraciones de la aplicación."
+  },
+  "language": "Idioma",
+  "@language": {
+    "description": "Selecciona el idioma de la aplicación."
+  },
+  "profile": "Perfil",
+  "@profile": {
+    "description": "Ver y editar la información de tu perfil."
+  },
+  "distanceMap": "Asteroides - NeoWs",
+  "@distanceMap": {
+    "description": "Ver el mapa de distancias de asteroides utilizando el servicio NeoWs."
+  },
+  "privacyPolicy": "Política de Privacidad",
+  "@privacyPolicy": {
+    "description": "Lee nuestra política de privacidad para entender cómo manejamos tus datos."
+  },
+  "selectDate": "Seleccionar fecha",
+  "@selectDate": {
+    "description": "Elige una fecha para ver la imagen del día u otro contenido relacionado."
+  },
+  "downloadImage": "Descargar imagen",
+  "@downloadImage": {
+    "description": "Guarda la imagen actual en el dispositivo."
+  },
+  "share": "Compartir",
+  "@share": {
+    "description": "Comparte la imagen del día con su descripción y un enlace al sitio."
+  },
+  "textSize": "Tamaño del texto",
+  "@textSize": {
+    "description": "Etiqueta para el control del tamaño de texto."
+  },
+  "imageSaved": "Imagen guardada",
+  "@imageSaved": {
+    "description": "Mensaje de confirmación cuando la imagen se guarda correctamente."
+  },
+  "theme": "Tema",
+  "@theme": {
+    "description": "Etiqueta para seleccionar el modo de tema de la aplicación."
+  }
+}

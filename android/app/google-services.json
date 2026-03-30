@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779021334113",
+    "project_id": "rigel-voyager",
+    "storage_bucket": "rigel-voyager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779021334113:android:67e228e25179cb4fcc5c20",
+        "android_client_info": {
+          "package_name": "com.rigelvoyageroficial.rigelvoyagerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9MRsAf_0ITqPL_hASm0i2molzKEJPkMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

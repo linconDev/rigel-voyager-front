@@ -1,0 +1,111 @@
+{
+  "@@locale": "en",
+  "login": "Login",
+  "@login": {
+    "description": "Login to your account to access personalized features and settings."
+  },
+  "username": "Username",
+  "@username": {
+    "description": "Enter your username to log in."
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Enter your password to log in."
+  },
+  "createAccount": "Create account",
+  "@createAccount": {
+    "description": "Create a new account to start using the app."
+  },
+  "register": "Register",
+  "@register": {
+    "description": "Register a new account with your details."
+  },
+  "loginFailed": "Login failed",
+  "@loginFailed": {
+    "description": "The login attempt was unsuccessful. Please check your credentials."
+  },
+  "registrationSuccessful": "Registration successful",
+  "@registrationSuccessful": {
+    "description": "Your account has been successfully created. You can now log in."
+  },
+  "registrationFailed": "Registration failed",
+  "@registrationFailed": {
+    "description": "There was an error during registration. Please try again."
+  },
+  "imageOfTheDay": "Image of the Day",
+  "@imageOfTheDay": {
+    "description": "View the featured image of the day from the space agency."
+  },
+  "failedLoadData": "Failed to load data",
+  "@failedLoadData": {
+    "description": "An error occurred while trying to load the data. Please check your internet connection."
+  },
+  "errorLoadingImage": "Error loading image",
+  "@errorLoadingImage": {
+    "description": "There was an error while trying to load the image. Please try again later."
+  },
+  "errorOccurred": "An error occurred",
+  "@errorOccurred": {
+    "description": "An unexpected error has occurred. Please try again later."
+  },
+  "noImageForDate": "No image for selected date",
+  "@noImageForDate": {
+    "description": "There is no image available for the selected date. Please choose another date."
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Navigate to the home screen of the app."
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Access the settings to customize your app experience."
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Log out of your account."
+  },
+  "saveSettings": "Save Settings",
+  "@saveSettings": {
+    "description": "Save the changes made in the settings."
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Select the language for the app interface."
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "View and edit your profile information."
+  },
+  "distanceMap": "Asteroids - NeoWs",
+  "@distanceMap": {
+    "description": "View the distance map of Near-Earth Objects (NEOs) from NASA's Near-Earth Object Web Service (NeoWs)."
+  },
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Read the app's privacy policy to understand how your data is handled."
+  },
+  "selectDate": "Select date",
+  "@selectDate": {
+    "description": "Choose a date to view the image of the day or other related content."
+  },
+  "downloadImage": "Download image",
+  "@downloadImage": {
+    "description": "Save the current image to your device."
+  },
+  "share": "Share",
+  "@share": {
+    "description": "Share the image of the day with its description and a link to the site."
+  },
+  "textSize": "Text size",
+  "@textSize": {
+    "description": "Label for the slider that controls global text size."
+  },
+  "imageSaved": "Image saved",
+  "@imageSaved": {
+    "description": "Confirmation message when the image has been saved successfully."
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Label for selecting the app theme mode."
+  }
+}
