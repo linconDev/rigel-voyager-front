@@ -3,13 +3,13 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'dart:convert';
 import 'package:jwt_decode/jwt_decode.dart';
 import 'package:http/http.dart' as https;
-import 'package:rigel_voyager_app/config/endpoints.dart';
+import 'package:rigel_voyager_front/config/endpoints.dart';
 
 class AuthService with ChangeNotifier {
   final _storage = const FlutterSecureStorage();
   String? _accessToken;
   String? _refreshToken;
-  bool   _rememberMe = false;
+  bool _rememberMe = false;
 
   bool get isAuthenticated => _accessToken != null;
 
@@ -17,7 +17,7 @@ class AuthService with ChangeNotifier {
   bool get isLoading => _isLoading;
 
   Future<void> loadToken() async {
-    _accessToken  = await _storage.read(key: 'accessToken');
+    _accessToken = await _storage.read(key: 'accessToken');
     _refreshToken = await _storage.read(key: 'refreshToken');
     _isLoading = false;
     notifyListeners();
@@ -35,9 +35,9 @@ class AuthService with ChangeNotifier {
     );
     if (res.statusCode == 201 || res.statusCode == 200) {
       final data = jsonDecode(res.body);
-      _accessToken  = data['accessToken'];
+      _accessToken = data['accessToken'];
       _refreshToken = data['refreshToken'];
-      _rememberMe   = rememberMe;
+      _rememberMe = rememberMe;
 
       await _storage.write(key: 'accessToken', value: _accessToken);
       if (rememberMe) {
@@ -72,7 +72,7 @@ class AuthService with ChangeNotifier {
     );
     if (res.statusCode == 200 || res.statusCode == 201) {
       final data = jsonDecode(res.body);
-      _accessToken  = data['accessToken'];
+      _accessToken = data['accessToken'];
       _refreshToken = data['refreshToken'];
       await _storage.write(key: 'accessToken', value: _accessToken);
       if (_rememberMe) {
@@ -107,9 +107,9 @@ class AuthService with ChangeNotifier {
   }
 
   Future<void> logout() async {
-    _accessToken  = null;
+    _accessToken = null;
     _refreshToken = null;
-    _rememberMe   = false;
+    _rememberMe = false;
     await _storage.delete(key: 'accessToken');
     await _storage.delete(key: 'refreshToken');
     notifyListeners();

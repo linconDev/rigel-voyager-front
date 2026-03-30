@@ -1,10 +1,10 @@
 import 'dart:convert';
-import 'package:rigel_voyager_app/config/endpoints.dart';
 import 'package:http/http.dart' as http;
+import 'package:rigel_voyager_front/config/endpoints.dart';
 import '../models/asteroid.dart';
 
 class NasaService {
-  static const _baseUrl = '${ApiConstants.rigelapi}/nasa/asteroids/data';
+  static const _baseUrl = '${ApiConstants.rigelapi}/asteroids/data';
 
   NasaService();
 

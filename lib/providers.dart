@@ -4,10 +4,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:http/http.dart' as http;
-import 'package:rigel_voyager_app/models/asteroid.dart';
-import 'package:rigel_voyager_app/services/apod_service.dart';
-import 'package:rigel_voyager_app/services/nasa_service.dart';
-import 'package:rigel_voyager_app/services/home_widget_service.dart';
+import 'package:rigel_voyager_front/models/asteroid.dart';
+import 'package:rigel_voyager_front/services/apod_service.dart';
+import 'package:rigel_voyager_front/services/home_widget_service.dart';
+import 'package:rigel_voyager_front/services/nasa_service.dart';
 
 import 'services/auth_service.dart';
 import 'services/settings_service.dart';
@@ -36,8 +36,8 @@ final apodServiceProvider = Provider<ApodService>((ref) {
 });
 
 // APOD Data Provider
-final apodProvider =
-    FutureProvider.autoDispose.family<Map<String, dynamic>, DateTime?>((ref, date) {
+final apodProvider = FutureProvider.autoDispose
+    .family<Map<String, dynamic>, DateTime?>((ref, date) {
   final apodService = ref.watch(apodServiceProvider);
   return apodService.fetchApod(date);
 });

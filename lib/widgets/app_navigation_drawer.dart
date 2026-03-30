@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:rigel_voyager_app/screens/asteroid_distance_map_screen.dart';
-import '../screens/home_screen.dart';
-import '../screens/settings_screen.dart';
-import 'package:rigel_voyager_app/l10n/app_localizations.dart';
+import 'package:rigel_voyager_front/l10n/app_localizations.dart';
+import 'package:rigel_voyager_front/screens/home/home_screen.dart';
+import 'package:rigel_voyager_front/screens/neo/neo_screen.dart';
+import 'package:rigel_voyager_front/screens/settings/settings_screen.dart';
 
 class AppNavigationDrawer extends ConsumerWidget {
   const AppNavigationDrawer({super.key});
@@ -47,7 +47,7 @@ class AppNavigationDrawer extends ConsumerWidget {
               Navigator.of(context).pop();
               Navigator.of(context).push(
                 MaterialPageRoute(
-                  builder: (_) => const AsteroidDistanceMapScreen(),
+                  builder: (_) => const NeoScreen(),
                 ),
               );
             },

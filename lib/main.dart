@@ -1,9 +1,11 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'screens/home_screen.dart';
+import 'package:rigel_voyager_front/l10n/app_localizations.dart';
+import 'package:rigel_voyager_front/screens/home/home_screen.dart';
 import 'providers.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:rigel_voyager_app/l10n/app_localizations.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
 

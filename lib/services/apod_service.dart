@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:intl/intl.dart';
-import 'package:rigel_voyager_app/config/endpoints.dart';
-import 'package:rigel_voyager_app/services/settings_service.dart';
+import 'package:rigel_voyager_front/config/endpoints.dart';
+import 'package:rigel_voyager_front/services/settings_service.dart';
 
 class ApodService {
   final SettingsService _settingsService;
@@ -14,11 +14,11 @@ class ApodService {
     final Uri url;
 
     if (date == null) {
-      url = Uri.parse('${ApiConstants.rigelapi}/nasa/apod?lang=$lang');
+      url = Uri.parse('${ApiConstants.rigelapi}/apod?lang=$lang');
     } else {
       final formattedDate = DateFormat('yyyy-MM-dd').format(date);
       url = Uri.parse(
-          '${ApiConstants.rigelapi}/nasa/apod/history?date=$formattedDate&lang=$lang');
+          '${ApiConstants.rigelapi}/apod/history?date=$formattedDate&lang=$lang');
     }
 
     final response = await http.get(
